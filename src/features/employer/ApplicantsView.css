@@ -1,0 +1,50 @@
+.applicants-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.applicant-card {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: box-shadow var(--transition-fast);
+}
+
+.applicant-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.applicant-info h3 {
+  font-size: var(--font-size-xl);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.applicant-meta {
+  display: flex;
+  gap: var(--space-4);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.applicant-meta span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.applicant-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 150px;
+}

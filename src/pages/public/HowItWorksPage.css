@@ -1,0 +1,277 @@
+/* ============================================================
+   HowItWorksPage.css
+   ============================================================ */
+
+.hiw-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Hero ── */
+.hiw-hero {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+  padding: var(--space-16) 0 var(--space-12);
+  text-align: center;
+  color: white;
+}
+
+.hiw-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: white;
+  margin-bottom: var(--space-5);
+}
+
+.hiw-hero p {
+  font-size: var(--font-size-lg);
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── Tab Switcher ── */
+.hiw-steps-section {
+  padding: var(--space-16) 0;
+  background: var(--color-bg-secondary);
+}
+
+.hiw-tab-switcher {
+  display: flex;
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-1);
+  width: fit-content;
+  margin: 0 auto var(--space-12);
+}
+
+.hiw-tab {
+  padding: var(--space-3) var(--space-8);
+  border-radius: var(--radius-full);
+  border: none;
+  background: transparent;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.hiw-tab.active {
+  background: var(--color-primary);
+  color: white;
+  box-shadow: 0 2px 8px rgba(15, 82, 186, 0.3);
+}
+
+/* ── Steps Grid ── */
+.hiw-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  margin-bottom: var(--space-10);
+}
+
+.hiw-steps-grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.hiw-step-card {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  text-align: center;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hiw-step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.hiw-step-icon {
+  width: 64px;
+  height: 64px;
+  background: var(--color-primary-surface);
+  color: var(--color-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-4);
+}
+
+.hiw-step-num {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+}
+
+.hiw-step-card h3 {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-3);
+}
+
+.hiw-step-card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.hiw-tab-cta {
+  text-align: center;
+}
+
+.hiw-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-primary);
+  color: white;
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.hiw-cta-btn:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ── Features ── */
+.hiw-features {
+  padding: var(--space-16) 0;
+  background: var(--color-bg-primary);
+}
+
+.hiw-section-header {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto var(--space-12);
+}
+
+.hiw-section-header h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-3);
+}
+
+.hiw-section-header p {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+.hiw-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.hiw-feature-card {
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background: var(--color-bg-secondary);
+  transition: box-shadow var(--transition-fast);
+}
+
+.hiw-feature-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.hiw-feature-icon {
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+
+.hiw-feature-card h3 {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.hiw-feature-card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}
+
+/* ── FAQ ── */
+.hiw-faq {
+  padding: var(--space-16) 0;
+  background: var(--color-bg-secondary);
+}
+
+.hiw-faq-list {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hiw-faq-item {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-primary);
+  margin-bottom: var(--space-3);
+  overflow: hidden;
+}
+
+.hiw-faq-q {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-5) var(--space-6);
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  gap: var(--space-4);
+}
+
+.hiw-faq-chevron {
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+  transition: transform var(--transition-fast);
+}
+
+.hiw-faq-item.open .hiw-faq-chevron {
+  transform: rotate(180deg);
+}
+
+.hiw-faq-a {
+  padding: 0 var(--space-6) var(--space-5);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  line-height: 1.7;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-4);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .hiw-steps-grid { grid-template-columns: 1fr 1fr; }
+  .hiw-steps-grid--4 { grid-template-columns: 1fr 1fr; }
+  .hiw-features-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .hiw-steps-grid { grid-template-columns: 1fr; }
+  .hiw-steps-grid--4 { grid-template-columns: 1fr; }
+  .hiw-features-grid { grid-template-columns: 1fr; }
+  .hiw-tab { padding: var(--space-2) var(--space-5); font-size: var(--font-size-sm); }
+}
